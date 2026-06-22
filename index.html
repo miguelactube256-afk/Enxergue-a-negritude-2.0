@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enxergue a Negritude</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="canvas-bg" aria-hidden="true"></canvas>
+  <div class="sculpture-3d" aria-hidden="true">
+    <div class="ring ring-a"></div>
+    <div class="ring ring-b"></div>
+    <div class="ring ring-c"></div>
+    <div class="core-3d"></div>
+    <div class="bar-3d bar-a"></div>
+    <div class="bar-3d bar-b"></div>
+    <div class="bar-3d bar-c"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#abertura">
+      <span></span>
+      Enxergue a Negritude
+    </a>
+    <nav aria-label="Navegação da apresentação">
+      <a href="#abertura">Abertura</a>
+      <a href="#bruno">Bruno</a>
+      <a href="#miguel-alves">Miguel Alves</a>
+      <a href="#miguel-arthur">Miguel Arthur</a>
+      <a href="#sergio">Sérgio</a>
+      <a href="#encerramento">Final</a>
+    </nav>
+    <button id="fullscreenBtn" type="button">Apresentar</button>
+  </header>
+
+  <aside class="hud" aria-label="Progresso">
+    <small>Slide</small>
+    <strong id="hudNumber">01</strong>
+    <span id="hudTitle">Abertura</span>
+    <i><b id="hudProgress"></b></i>
+  </aside>
+
+  <main>
+    <section id="abertura" class="slide hero" data-step="01" data-title="Abertura">
+      <div class="slide-copy">
+        <p class="eyebrow">Pequeno Manual Antirracista • Djamila Ribeiro</p>
+        <h1>Enxergue<br>a Negritude</h1>
+        <p class="lead">
+          Um capítulo sobre racismo naturalizado, identidade negra e a importância de reconhecer a
+          cor para combater desigualdades reais.
+        </p>
+      </div>
+
+      <div class="panel opening-panel">
+        <div class="orbital-badge" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </div>
+        <span class="speaker">Todos • abertura</span>
+        <h2>Ideia de partida</h2>
+        <p>
+          O racismo está no cotidiano brasileiro, muitas vezes de forma silenciosa. Para enfrentá-lo,
+          primeiro é preciso reconhecê-lo.
+        </p>
+        <div class="mini-grid">
+          <strong>Reconhecer</strong>
+          <strong>Nomear</strong>
+          <strong>Valorizar</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="bruno" class="slide" data-step="02" data-title="Bruno">
+      <div class="slide-head">
+        <div class="section-orb" aria-hidden="true"></div>
+        <p class="eyebrow">Parte 1 • Bruno</p>
+        <h2>Divisão social e experiência pessoal</h2>
+        <p>
+          Djamila parte da própria vivência para mostrar como o racismo marca o lugar social de
+          pessoas negras desde cedo.
+        </p>
+      </div>
+
+      <div class="card-grid four">
+        <article class="card">
+          <span>01</span>
+          <h3>Divisão histórica</h3>
+          <p>A falta de reflexão sobre a desigualdade racial reforça a discriminação há séculos.</p>
+        </article>
+        <article class="card">
+          <span>02</span>
+          <h3>Racismo naturalizado</h3>
+          <p>Às vezes aparece como algo “normal” ou até “gentil”, mas continua sendo violência.</p>
+        </article>
+        <article class="card">
+          <span>03</span>
+          <h3>Experiências concretas</h3>
+          <p>Ela relata situações em que foi julgada pelo lugar social esperado para uma mulher negra.</p>
+        </article>
+        <article class="card">
+          <span>04</span>
+          <h3>Autoestima ferida</h3>
+          <p>Comentários sobre aparência, cabelo e “normalidade” afetam a percepção de si mesma.</p>
+        </article>
+      </div>
+
+      <div class="quote-strip">
+        <span>Ponto-chave</span>
+        <strong>O problema não é a pessoa negra “se adaptar”; é o padrão branco ser tratado como regra.</strong>
+      </div>
+    </section>
+
+    <section id="miguel-alves" class="slide split" data-step="03" data-title="Miguel Alves">
+      <div class="slide-head">
+        <div class="section-orb cube-mode" aria-hidden="true"></div>
+        <p class="eyebrow">Parte 2 • Miguel Alves</p>
+        <h2>Condescendência, estereótipos e trabalho</h2>
+        <p>
+          A autora mostra que o racismo também aparece em elogios suspeitos, expectativas baixas e
+          necessidade constante de provar competência.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article>
+          <span>Universidade</span>
+          <h3>“Ajuda” que diminui</h3>
+          <p>Elogios ou surpresas podem esconder a ideia de que a pessoa negra não conquistou por mérito.</p>
+        </article>
+        <article>
+          <span>Trabalho</span>
+          <h3>Competência sob suspeita</h3>
+          <p>No ambiente profissional, pessoas negras muitas vezes precisam provar preparo o tempo todo.</p>
+        </article>
+        <article>
+          <span>Estereótipos</span>
+          <h3>Espaços negados</h3>
+          <p>Muitas pessoas deixam de buscar oportunidades por aprenderem que certos lugares “não são para elas”.</p>
+        </article>
+      </div>
+
+      <div class="focus-card">
+        <span>Resumo da parte</span>
+        <strong>Racismo não precisa gritar para agir.</strong>
+        <p>Ele pode aparecer em piadas, comentários “inocentes”, desconfiança e expectativas baixas.</p>
+      </div>
+    </section>
+
+    <section id="miguel-arthur" class="slide" data-step="04" data-title="Miguel Arthur">
+      <div class="slide-head centered">
+        <div class="section-orb constellation-mode" aria-hidden="true"></div>
+        <p class="eyebrow">Parte 3 • Miguel Arthur</p>
+        <h2>Resistência e valorização da cultura negra</h2>
+        <p>
+          Djamila apresenta movimentos que transformaram a luta antirracista também em disputa
+          cultural, estética e intelectual.
+        </p>
+      </div>
+
+      <div class="movement-grid">
+        <article>
+          <span>Estados Unidos</span>
+          <h3>Panteras Negras</h3>
+          <p>Luta contra segregação racial e afirmação da estética negra, com referências como Angela Davis.</p>
+        </article>
+        <article>
+          <span>Brasil • 1944</span>
+          <h3>Teatro Experimental do Negro</h3>
+          <p>Projeto de Abdias do Nascimento que valorizou cultura afro-brasileira por meio da arte e educação.</p>
+        </article>
+        <article>
+          <span>Literatura • 1978</span>
+          <h3>Cadernos Negros</h3>
+          <p>Publicação de contos e poemas de escritores negros, incluindo textos de Conceição Evaristo.</p>
+        </article>
+        <article>
+          <span>Fotografia</span>
+          <h3>Amazônia Negra</h3>
+          <p>Projeto de Marcela Bonfim voltado ao reconhecimento de culturas negras em Rondônia.</p>
+        </article>
+      </div>
+
+      <div class="quote-strip compact">
+        <span>Síntese</span>
+        <strong>Resistência negra é política, cultural, estética e intelectual.</strong>
+      </div>
+    </section>
+
+    <section id="sergio" class="slide split reverse" data-step="05" data-title="Sérgio">
+      <div class="slide-head">
+        <div class="section-orb lens-mode" aria-hidden="true"></div>
+        <p class="eyebrow">Parte 4 • Sérgio</p>
+        <h2>Por que é preciso enxergar a cor?</h2>
+        <p>
+          A conclusão da autora critica a ideia de ignorar a cor, porque isso torna invisível um
+          problema que continua organizando relações sociais.
+        </p>
+      </div>
+
+      <div class="do-dont">
+        <article>
+          <span>Não resolve</span>
+          <h3>“Eu não vejo cor”</h3>
+          <p>A frase pode parecer neutra, mas apaga desigualdades e impede o debate real.</p>
+        </article>
+        <article>
+          <span>Caminho</span>
+          <h3>Enxergar relações raciais</h3>
+          <p>Falar de negritude e branquitude ajuda a entender como a sociedade criou hierarquias.</p>
+        </article>
+      </div>
+
+      <div class="focus-card">
+        <span>Fechamento da autora</span>
+        <strong>A diversidade não é o problema.</strong>
+        <p>O problema é transformar diferença em hierarquia, colocando a branquitude como padrão.</p>
+      </div>
+    </section>
+
+    <section id="encerramento" class="slide final" data-step="06" data-title="Final">
+      <div class="final-panel">
+        <div class="final-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="eyebrow">Encerramento • Todos</p>
+        <h2>Reconhecer para transformar</h2>
+        <p>
+          O capítulo mostra que o silêncio sobre a cor não resolve o racismo. Reconhecer, nomear e
+          valorizar a negritude é essencial para uma sociedade mais justa e consciente.
+        </p>
+
+        <div class="final-grid">
+          <article><span>01</span><strong>Racismo precisa ser visto</strong></article>
+          <article><span>02</span><strong>Negritude deve ser valorizada</strong></article>
+          <article><span>03</span><strong>Igualdade exige ação concreta</strong></article>
+        </div>
+
+        <strong class="thanks">Obrigado pela atenção.</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
